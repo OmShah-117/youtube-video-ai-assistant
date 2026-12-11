@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+slowapi
+youtube-transcript-api
+langchain-text-splitters
+langchain-google-genai
+langchain-community
+langchain-groq
+faiss-cpu
